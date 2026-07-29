@@ -1,6 +1,7 @@
 {
   "name": "@relintio/angular-agent",
   "version": "1.0.0",
+  "type": "module",
   "description": "Official Angular WAF protection agent for Relintio.",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -41,5 +42,11 @@
   "homepage": "https://relintio.com/docs/quickstart/angular",
   "bugs": {
     "url": "https://github.com/Relintio/relintio-angular-agent/issues"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
   }
 }
