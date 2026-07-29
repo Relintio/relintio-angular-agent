@@ -1,0 +1,45 @@
+{
+  "name": "@relintio/angular-agent",
+  "version": "1.0.0",
+  "description": "Official Angular WAF protection agent for Relintio.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "angular",
+    "relintio",
+    "waf",
+    "security",
+    "http-interceptor",
+    "bot-detection"
+  ],
+  "author": "Relintio Operations <operations@relintio.com>",
+  "license": "MIT",
+  "dependencies": {
+    "@relintio/browser-core": "^1.0.0"
+  },
+  "peerDependencies": {
+    "@angular/common": ">=16.0.0",
+    "@angular/core": ">=16.0.0",
+    "rxjs": "^7.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Relintio/relintio-angular-agent.git"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "homepage": "https://relintio.com/docs/quickstart/angular",
+  "bugs": {
+    "url": "https://github.com/Relintio/relintio-angular-agent/issues"
+  }
+}
