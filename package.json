@@ -1,6 +1,6 @@
 {
   "name": "@relintio/angular-agent",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "Official Angular WAF protection agent for Relintio.",
   "main": "dist/index.js",
